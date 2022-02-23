@@ -2,5 +2,5 @@
 The brushing time is set to 2 minutes as ADA (American Dental Association) suggests. However it may work differently for little ones, you can change the brushing time in the **Settings**.
 
 ## I have 2 kids. Does it support multiple users?
-The application is currently supporting only one user. We are working to support multiple users in the upcoming release.....
+The application is currently supporting only one user. We are working to support multiple users in the upcoming release.
 
