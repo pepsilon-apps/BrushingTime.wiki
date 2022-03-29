@@ -8,5 +8,5 @@ The application is currently supporting only one user. We are working to support
 The avatar pictures are provided by Cynthia, Daniel, Eva, Megan and Zoe.
 
 ## Where did you get the background music?
-The background music was provided by Fesliyan Studios.
+The background music is provided by Fesliyan Studios.
 https://www.fesliyanstudios.com/royalty-free-music/downloads-c/children-kids-music/51
