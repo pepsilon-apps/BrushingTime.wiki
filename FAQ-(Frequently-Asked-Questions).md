@@ -5,7 +5,7 @@ The brushing duration is set to 2 minutes suggested by ADA (American Dental Asso
 The application is currently supporting only one user.
 
 ## Who drew the avatar pictures?
-The avatar pictures are provided by Cynthia, Daniel, Eva, Megan and Zoe.
+The avatar pictures are provided by Cynthia, Chloe, Daniel, Eva, Megan and Zoe.
 
 ## Where did you get the background music?
 The background music is provided by Fesliyan Studios.
